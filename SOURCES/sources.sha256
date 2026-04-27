@@ -1,0 +1,3 @@
+0b0e50f160e3a2eb979886fb950e8d0e5ff9bb860384edb94ee1b01ccac7f7ad  Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch
+49457656ddf2edc812bb894016e207c0e89c5facf5bf6ceba5e7cff4ec235851  Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch
+55453633e3ff24ce325b34bc2c8157b9859962a31ab5cf28bf7ccc1c9b3a3eaa  Net-IDN-Encode-2.500.tar.gz

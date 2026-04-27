@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "Net-IDN-Encode-2.500.tar.gz",
+      "gost12": "b01b9cfa1c7d6a3eea77900e4775e7990dee66d74cd745c8a22639788552913b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Net-IDN-Encode-2.500.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/C/CF/CFAERBER/Net-IDN-Encode-2.500.tar.gz",
+      "sha256": "55453633e3ff24ce325b34bc2c8157b9859962a31ab5cf28bf7ccc1c9b3a3eaa",
+      "size": 648108,
+      "token": "https://cpan.metacpan.org/authors/id/C/CF/CFAERBER/Net-IDN-Encode-2.500.tar.gz",
+      "wanted": "Net-IDN-Encode-2.500.tar.gz"
+    },
+    {
+      "dst_name": "Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch",
+      "gost12": "594fc269958f0ba6b57693f8c6708cadee374acfffcaeae239f5006c07f9c933",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Net-IDN-Encode/raw/rawhide/f/Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch",
+      "sha256": "0b0e50f160e3a2eb979886fb950e8d0e5ff9bb860384edb94ee1b01ccac7f7ad",
+      "size": 37623,
+      "token": "https://src.fedoraproject.org/rpms/perl-Net-IDN-Encode/raw/rawhide/f/Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch",
+      "wanted": "Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch"
+    },
+    {
+      "dst_name": "Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch",
+      "gost12": "3aba969e3907b3230607bf888994779eb71febd6e198e66a5a9634b0619dc619",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Net-IDN-Encode/raw/rawhide/f/Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch",
+      "sha256": "49457656ddf2edc812bb894016e207c0e89c5facf5bf6ceba5e7cff4ec235851",
+      "size": 10808,
+      "token": "https://src.fedoraproject.org/rpms/perl-Net-IDN-Encode/raw/rawhide/f/Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch",
+      "wanted": "Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Net-IDN-Encode",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.500-1",
+    "name": "perl-Net-IDN-Encode",
+    "release": "1",
+    "version": "2.500"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Net-IDN-Encode.spec",
+    "gost12": "13341adbe5d5c227da37adb6a0abcccd8f62f0a45b0178c587e7808875aeb5b3",
+    "preprocessed_sha256": "21e4b81fdfddf23a43da35bb379ad6dcbd3fb17a386a7bd0199566830e8726c2",
+    "sha256": "b86ce27a47553d46eab1955dcfde3995596e616569eafd97915f1ec6d90be825"
+  }
+}

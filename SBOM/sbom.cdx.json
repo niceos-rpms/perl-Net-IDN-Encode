@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Net-IDN-Encode"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Net-IDN-Encode",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Net-IDN-Encode"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.500-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b86ce27a47553d46eab1955dcfde3995596e616569eafd97915f1ec6d90be825"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "10c9ffc5ff942881cf75fafe723f4b420b742ec87d5c7e1ccb424b4a9ed99d49"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Net-IDN-Encode@2.500-1",
+      "type": "library",
+      "version": "2.500-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55453633e3ff24ce325b34bc2c8157b9859962a31ab5cf28bf7ccc1c9b3a3eaa"
+        }
+      ],
+      "name": "Net-IDN-Encode-2.500.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/C/CF/CFAERBER/Net-IDN-Encode-2.500.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Net-IDN-Encode-2.500.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0b0e50f160e3a2eb979886fb950e8d0e5ff9bb860384edb94ee1b01ccac7f7ad"
+        }
+      ],
+      "name": "Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Net-IDN-Encode/raw/rawhide/f/Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Net-IDN-Encode-2.500-Make-generated-arrays-available-at-compile-time.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "49457656ddf2edc812bb894016e207c0e89c5facf5bf6ceba5e7cff4ec235851"
+        }
+      ],
+      "name": "Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Net-IDN-Encode/raw/rawhide/f/Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Net-IDN-Encode-2.500-use_uvchr_to_utf8_flags_instead_of_uvuni_to_utf8_flags.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Net-IDN-Encode"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Net-IDN-Encode",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Net-IDN-Encode"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.500-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b86ce27a47553d46eab1955dcfde3995596e616569eafd97915f1ec6d90be825"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "10c9ffc5ff942881cf75fafe723f4b420b742ec87d5c7e1ccb424b4a9ed99d49"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Net-IDN-Encode@2.500-1",
+      "type": "library",
+      "version": "2.500-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
